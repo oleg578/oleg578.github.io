@@ -3,7 +3,7 @@
         "title": "Des verbes français du 3ème groupe",
         "total_verbs": 327,
         "conjugation_groups": 12,
-        "description": "Des verbes avec conjugaison au présent et regroupement par types"
+        "description": "Des verbes avec conjugaison au présent, passé composé et imparfait, regroupés par types"
     },
     "conjugation_groups": {
         "group_1_etre_aller_avoir_faire": {
@@ -23,6 +23,22 @@
                         "nous": "sommes",
                         "vous": "êtes",
                         "ils/elles": "sont"
+                    },
+                    "passe_compose": {
+                        "je": "ai été",
+                        "tu": "as été",
+                        "il/elle": "a été",
+                        "nous": "avons été",
+                        "vous": "avez été",
+                        "ils/elles": "ont été"
+                    },
+                    "imparfait": {
+                        "je": "étais",
+                        "tu": "étais",
+                        "il/elle": "était",
+                        "nous": "étions",
+                        "vous": "étiez",
+                        "ils/elles": "étaient"
                     }
                 },
                 {
@@ -38,6 +54,22 @@
                         "nous": "avons",
                         "vous": "avez",
                         "ils/elles": "ont"
+                    },
+                    "passe_compose": {
+                        "je": "ai eu",
+                        "tu": "as eu",
+                        "il/elle": "a eu",
+                        "nous": "avons eu",
+                        "vous": "avez eu",
+                        "ils/elles": "ont eu"
+                    },
+                    "imparfait": {
+                        "je": "avais",
+                        "tu": "avais",
+                        "il/elle": "avait",
+                        "nous": "avions",
+                        "vous": "aviez",
+                        "ils/elles": "avaient"
                     }
                 },
                 {
@@ -53,6 +85,22 @@
                         "nous": "faisons",
                         "vous": "faites",
                         "ils/elles": "font"
+                    },
+                    "passe_compose": {
+                        "je": "ai fait",
+                        "tu": "as fait",
+                        "il/elle": "a fait",
+                        "nous": "avons fait",
+                        "vous": "avez fait",
+                        "ils/elles": "ont fait"
+                    },
+                    "imparfait": {
+                        "je": "faisais",
+                        "tu": "faisais",
+                        "il/elle": "faisait",
+                        "nous": "faisions",
+                        "vous": "faisiez",
+                        "ils/elles": "faisaient"
                     }
                 },
                 {
@@ -68,6 +116,22 @@
                         "nous": "allons",
                         "vous": "allez",
                         "ils/elles": "vont"
+                    },
+                    "passe_compose": {
+                        "je": "suis allé(e)",
+                        "tu": "es allé(e)",
+                        "il/elle": "est allé(e)",
+                        "nous": "sommes allé(e)s",
+                        "vous": "êtes allé(e)(s)",
+                        "ils/elles": "sont allé(e)s"
+                    },
+                    "imparfait": {
+                        "je": "allais",
+                        "tu": "allais",
+                        "il/elle": "allait",
+                        "nous": "allions",
+                        "vous": "alliez",
+                        "ils/elles": "allaient"
                     }
                 }
             ]
@@ -90,6 +154,22 @@
                         "nous": "disons",
                         "vous": "dites",
                         "ils/elles": "disent"
+                    },
+                    "passe_compose": {
+                        "je": "ai dit",
+                        "tu": "as dit",
+                        "il/elle": "a dit",
+                        "nous": "avons dit",
+                        "vous": "avez dit",
+                        "ils/elles": "ont dit"
+                    },
+                    "imparfait": {
+                        "je": "disais",
+                        "tu": "disais",
+                        "il/elle": "disait",
+                        "nous": "disions",
+                        "vous": "disiez",
+                        "ils/elles": "disaient"
                     }
                 },
                 {
@@ -105,6 +185,22 @@
                         "nous": "lisons",
                         "vous": "lisez",
                         "ils/elles": "lisent"
+                    },
+                    "passe_compose": {
+                        "je": "ai lu",
+                        "tu": "as lu",
+                        "il/elle": "a lu",
+                        "nous": "avons lu",
+                        "vous": "avez lu",
+                        "ils/elles": "ont lu"
+                    },
+                    "imparfait": {
+                        "je": "lisais",
+                        "tu": "lisais",
+                        "il/elle": "lisait",
+                        "nous": "lisions",
+                        "vous": "lisiez",
+                        "ils/elles": "lisaient"
                     }
                 }
             ]
@@ -127,6 +223,22 @@
                         "nous": "pouvons",
                         "vous": "pouvez",
                         "ils/elles": "peuvent"
+                    },
+                    "passe_compose": {
+                        "je": "ai pu",
+                        "tu": "as pu",
+                        "il/elle": "a pu",
+                        "nous": "avons pu",
+                        "vous": "avez pu",
+                        "ils/elles": "ont pu"
+                    },
+                    "imparfait": {
+                        "je": "pouvais",
+                        "tu": "pouvais",
+                        "il/elle": "pouvait",
+                        "nous": "pouvions",
+                        "vous": "pouviez",
+                        "ils/elles": "pouvaient"
                     }
                 },
                 {
@@ -142,6 +254,22 @@
                         "nous": "voulons",
                         "vous": "voulez",
                         "ils/elles": "veulent"
+                    },
+                    "passe_compose": {
+                        "je": "ai voulu",
+                        "tu": "as voulu",
+                        "il/elle": "a voulu",
+                        "nous": "avons voulu",
+                        "vous": "avez voulu",
+                        "ils/elles": "ont voulu"
+                    },
+                    "imparfait": {
+                        "je": "voulais",
+                        "tu": "voulais",
+                        "il/elle": "voulait",
+                        "nous": "voulions",
+                        "vous": "vouliez",
+                        "ils/elles": "voulaient"
                     }
                 },
                 {
@@ -157,6 +285,22 @@
                         "nous": "valons",
                         "vous": "valez",
                         "ils/elles": "valent"
+                    },
+                    "passe_compose": {
+                        "je": "ai valu",
+                        "tu": "as valu",
+                        "il/elle": "a valu",
+                        "nous": "avons valu",
+                        "vous": "avez valu",
+                        "ils/elles": "ont valu"
+                    },
+                    "imparfait": {
+                        "je": "valais",
+                        "tu": "valais",
+                        "il/elle": "valait",
+                        "nous": "valions",
+                        "vous": "valiez",
+                        "ils/elles": "valaient"
                     }
                 },
                 {
@@ -172,6 +316,22 @@
                         "nous": "prévalons",
                         "vous": "prévalez",
                         "ils/elles": "prévalent"
+                    },
+                    "passe_compose": {
+                        "je": "ai prévalu",
+                        "tu": "as prévalu",
+                        "il/elle": "a prévalu",
+                        "nous": "avons prévalu",
+                        "vous": "avez prévalu",
+                        "ils/elles": "ont prévalu"
+                    },
+                    "imparfait": {
+                        "je": "prévalais",
+                        "tu": "prévalais",
+                        "il/elle": "prévalait",
+                        "nous": "prévalions",
+                        "vous": "prévaliez",
+                        "ils/elles": "prévalaient"
                     }
                 }
             ]
@@ -194,6 +354,22 @@
                         "nous": "voyons",
                         "vous": "voyez",
                         "ils/elles": "voient"
+                    },
+                    "passe_compose": {
+                        "je": "ai vu",
+                        "tu": "as vu",
+                        "il/elle": "a vu",
+                        "nous": "avons vu",
+                        "vous": "avez vu",
+                        "ils/elles": "ont vu"
+                    },
+                    "imparfait": {
+                        "je": "voyais",
+                        "tu": "voyais",
+                        "il/elle": "voyait",
+                        "nous": "voyions",
+                        "vous": "voyiez",
+                        "ils/elles": "voyaient"
                     }
                 },
                 {
@@ -209,6 +385,22 @@
                         "nous": "savons",
                         "vous": "savez",
                         "ils/elles": "savent"
+                    },
+                    "passe_compose": {
+                        "je": "ai su",
+                        "tu": "as su",
+                        "il/elle": "a su",
+                        "nous": "avons su",
+                        "vous": "avez su",
+                        "ils/elles": "ont su"
+                    },
+                    "imparfait": {
+                        "je": "savais",
+                        "tu": "savais",
+                        "il/elle": "savait",
+                        "nous": "savions",
+                        "vous": "saviez",
+                        "ils/elles": "savaient"
                     }
                 }
             ]
@@ -231,6 +423,22 @@
                         "nous": "venons",
                         "vous": "venez",
                         "ils/elles": "viennent"
+                    },
+                    "passe_compose": {
+                        "je": "suis venu(e)",
+                        "tu": "es venu(e)",
+                        "il/elle": "est venu(e)",
+                        "nous": "sommes venu(e)s",
+                        "vous": "êtes venu(e)(s)",
+                        "ils/elles": "sont venu(e)s"
+                    },
+                    "imparfait": {
+                        "je": "venais",
+                        "tu": "venais",
+                        "il/elle": "venait",
+                        "nous": "venions",
+                        "vous": "veniez",
+                        "ils/elles": "venaient"
                     }
                 },
                 {
@@ -246,6 +454,22 @@
                         "nous": "tenons",
                         "vous": "tenez",
                         "ils/elles": "tiennent"
+                    },
+                    "passe_compose": {
+                        "je": "ai tenu",
+                        "tu": "as tenu",
+                        "il/elle": "a tenu",
+                        "nous": "avons tenu",
+                        "vous": "avez tenu",
+                        "ils/elles": "ont tenu"
+                    },
+                    "imparfait": {
+                        "je": "tenais",
+                        "tu": "tenais",
+                        "il/elle": "tenait",
+                        "nous": "tenions",
+                        "vous": "teniez",
+                        "ils/elles": "tenaient"
                     }
                 },
                 {
@@ -261,6 +485,22 @@
                         "nous": "devenons",
                         "vous": "devenez",
                         "ils/elles": "deviennent"
+                    },
+                    "passe_compose": {
+                        "je": "suis devenu(e)",
+                        "tu": "es devenu(e)",
+                        "il/elle": "est devenu(e)",
+                        "nous": "sommes devenu(e)s",
+                        "vous": "êtes devenu(e)(s)",
+                        "ils/elles": "sont devenu(e)s"
+                    },
+                    "imparfait": {
+                        "je": "devenais",
+                        "tu": "devenais",
+                        "il/elle": "devenait",
+                        "nous": "devenions",
+                        "vous": "deveniez",
+                        "ils/elles": "devenaient"
                     }
                 }
             ]
@@ -282,6 +522,22 @@
                         "nous": "prenons",
                         "vous": "prenez",
                         "ils/elles": "prennent"
+                    },
+                    "passe_compose": {
+                        "je": "ai pris",
+                        "tu": "as pris",
+                        "il/elle": "a pris",
+                        "nous": "avons pris",
+                        "vous": "avez pris",
+                        "ils/elles": "ont pris"
+                    },
+                    "imparfait": {
+                        "je": "prenais",
+                        "tu": "prenais",
+                        "il/elle": "prenait",
+                        "nous": "prenions",
+                        "vous": "preniez",
+                        "ils/elles": "prenaient"
                     }
                 }
             ]
@@ -303,6 +559,22 @@
                         "nous": "mettons",
                         "vous": "mettez",
                         "ils/elles": "mettent"
+                    },
+                    "passe_compose": {
+                        "je": "ai mis",
+                        "tu": "as mis",
+                        "il/elle": "a mis",
+                        "nous": "avons mis",
+                        "vous": "avez mis",
+                        "ils/elles": "ont mis"
+                    },
+                    "imparfait": {
+                        "je": "mettais",
+                        "tu": "mettais",
+                        "il/elle": "mettait",
+                        "nous": "mettions",
+                        "vous": "mettiez",
+                        "ils/elles": "mettaient"
                     }
                 }
             ]
@@ -324,6 +596,22 @@
                         "nous": "sortons",
                         "vous": "sortez",
                         "ils/elles": "sortent"
+                    },
+                    "passe_compose": {
+                        "je": "suis sorti(e)",
+                        "tu": "es sorti(e)",
+                        "il/elle": "est sorti(e)",
+                        "nous": "sommes sorti(e)s",
+                        "vous": "êtes sorti(e)(s)",
+                        "ils/elles": "sont sorti(e)s"
+                    },
+                    "imparfait": {
+                        "je": "sortais",
+                        "tu": "sortais",
+                        "il/elle": "sortait",
+                        "nous": "sortions",
+                        "vous": "sortiez",
+                        "ils/elles": "sortaient"
                     }
                 },
                 {
@@ -339,6 +627,22 @@
                         "nous": "partons",
                         "vous": "partez",
                         "ils/elles": "partent"
+                    },
+                    "passe_compose": {
+                        "je": "suis parti(e)",
+                        "tu": "es parti(e)",
+                        "il/elle": "est parti(e)",
+                        "nous": "sommes parti(e)s",
+                        "vous": "êtes parti(e)(s)",
+                        "ils/elles": "sont parti(e)s"
+                    },
+                    "imparfait": {
+                        "je": "partais",
+                        "tu": "partais",
+                        "il/elle": "partait",
+                        "nous": "partions",
+                        "vous": "partiez",
+                        "ils/elles": "partaient"
                     }
                 },
                 {
@@ -354,6 +658,22 @@
                         "nous": "dormons",
                         "vous": "dormez",
                         "ils/elles": "dorment"
+                    },
+                    "passe_compose": {
+                        "je": "ai dormi",
+                        "tu": "as dormi",
+                        "il/elle": "a dormi",
+                        "nous": "avons dormi",
+                        "vous": "avez dormi",
+                        "ils/elles": "ont dormi"
+                    },
+                    "imparfait": {
+                        "je": "dormais",
+                        "tu": "dormais",
+                        "il/elle": "dormait",
+                        "nous": "dormions",
+                        "vous": "dormiez",
+                        "ils/elles": "dormaient"
                     }
                 },
                 {
@@ -369,6 +689,22 @@
                         "nous": "servons",
                         "vous": "servez",
                         "ils/elles": "servent"
+                    },
+                    "passe_compose": {
+                        "je": "ai servi",
+                        "tu": "as servi",
+                        "il/elle": "a servi",
+                        "nous": "avons servi",
+                        "vous": "avez servi",
+                        "ils/elles": "ont servi"
+                    },
+                    "imparfait": {
+                        "je": "servais",
+                        "tu": "servais",
+                        "il/elle": "servait",
+                        "nous": "servions",
+                        "vous": "serviez",
+                        "ils/elles": "servaient"
                     }
                 },
                 {
@@ -384,6 +720,22 @@
                         "nous": "sentons",
                         "vous": "sentez",
                         "ils/elles": "sentent"
+                    },
+                    "passe_compose": {
+                        "je": "ai senti",
+                        "tu": "as senti",
+                        "il/elle": "a senti",
+                        "nous": "avons senti",
+                        "vous": "avez senti",
+                        "ils/elles": "ont senti"
+                    },
+                    "imparfait": {
+                        "je": "sentais",
+                        "tu": "sentais",
+                        "il/elle": "sentait",
+                        "nous": "sentions",
+                        "vous": "sentiez",
+                        "ils/elles": "sentaient"
                     }
                 },
                 {
@@ -399,6 +751,22 @@
                         "nous": "mentons",
                         "vous": "mentez",
                         "ils/elles": "mentent"
+                    },
+                    "passe_compose": {
+                        "je": "ai menti",
+                        "tu": "as menti",
+                        "il/elle": "a menti",
+                        "nous": "avons menti",
+                        "vous": "avez menti",
+                        "ils/elles": "ont menti"
+                    },
+                    "imparfait": {
+                        "je": "mentais",
+                        "tu": "mentais",
+                        "il/elle": "mentait",
+                        "nous": "mentions",
+                        "vous": "mentiez",
+                        "ils/elles": "mentaient"
                     }
                 },
                 {
@@ -414,6 +782,22 @@
                         "nous": "démentons",
                         "vous": "démentez",
                         "ils/elles": "démentent"
+                    },
+                    "passe_compose": {
+                        "je": "ai démenti",
+                        "tu": "as démenti",
+                        "il/elle": "a démenti",
+                        "nous": "avons démenti",
+                        "vous": "avez démenti",
+                        "ils/elles": "ont démenti"
+                    },
+                    "imparfait": {
+                        "je": "démentais",
+                        "tu": "démentais",
+                        "il/elle": "démentait",
+                        "nous": "démentions",
+                        "vous": "démentiez",
+                        "ils/elles": "démentaient"
                     }
                 },
                 {
@@ -429,6 +813,22 @@
                         "nous": "repentons",
                         "vous": "repentez",
                         "ils/elles": "repentent"
+                    },
+                    "passe_compose": {
+                        "je": "suis repenti(e)",
+                        "tu": "es repenti(e)",
+                        "il/elle": "est repenti(e)",
+                        "nous": "sommes repenti(e)s",
+                        "vous": "êtes repenti(e)(s)",
+                        "ils/elles": "sont repenti(e)s"
+                    },
+                    "imparfait": {
+                        "je": "repentais",
+                        "tu": "repentais",
+                        "il/elle": "repentait",
+                        "nous": "repentions",
+                        "vous": "repentiez",
+                        "ils/elles": "repentaient"
                     }
                 }
             ]
@@ -450,6 +850,22 @@
                         "nous": "offrons",
                         "vous": "offrez",
                         "ils/elles": "offrent"
+                    },
+                    "passe_compose": {
+                        "je": "ai offert",
+                        "tu": "as offert",
+                        "il/elle": "a offert",
+                        "nous": "avons offert",
+                        "vous": "avez offert",
+                        "ils/elles": "ont offert"
+                    },
+                    "imparfait": {
+                        "je": "offrais",
+                        "tu": "offrais",
+                        "il/elle": "offrait",
+                        "nous": "offrions",
+                        "vous": "offriez",
+                        "ils/elles": "offraient"
                     }
                 },
                 {
@@ -465,6 +881,22 @@
                         "nous": "ouvrons",
                         "vous": "ouvrez",
                         "ils/elles": "ouvrent"
+                    },
+                    "passe_compose": {
+                        "je": "ai ouvert",
+                        "tu": "as ouvert",
+                        "il/elle": "a ouvert",
+                        "nous": "avons ouvert",
+                        "vous": "avez ouvert",
+                        "ils/elles": "ont ouvert"
+                    },
+                    "imparfait": {
+                        "je": "ouvrais",
+                        "tu": "ouvrais",
+                        "il/elle": "ouvrait",
+                        "nous": "ouvrions",
+                        "vous": "ouvriez",
+                        "ils/elles": "ouvraient"
                     }
                 },
                 {
@@ -480,6 +912,22 @@
                         "nous": "couvrons",
                         "vous": "couvrez",
                         "ils/elles": "couvrent"
+                    },
+                    "passe_compose": {
+                        "je": "ai couvert",
+                        "tu": "as couvert",
+                        "il/elle": "a couvert",
+                        "nous": "avons couvert",
+                        "vous": "avez couvert",
+                        "ils/elles": "ont couvert"
+                    },
+                    "imparfait": {
+                        "je": "couvrais",
+                        "tu": "couvrais",
+                        "il/elle": "couvrait",
+                        "nous": "couvrions",
+                        "vous": "couvriez",
+                        "ils/elles": "couvraient"
                     }
                 },
                 {
@@ -495,6 +943,22 @@
                         "nous": "entrouvrons",
                         "vous": "entrouvrez",
                         "ils/elles": "entrouvrent"
+                    },
+                    "passe_compose": {
+                        "je": "ai entrouvert",
+                        "tu": "as entrouvert",
+                        "il/elle": "a entrouvert",
+                        "nous": "avons entrouvert",
+                        "vous": "avez entrouvert",
+                        "ils/elles": "ont entrouvert"
+                    },
+                    "imparfait": {
+                        "je": "entrouvrais",
+                        "tu": "entrouvrais",
+                        "il/elle": "entrouvrait",
+                        "nous": "entrouvrions",
+                        "vous": "entrouvriez",
+                        "ils/elles": "entrouvraient"
                     }
                 }
             ]
@@ -516,6 +980,22 @@
                         "nous": "connaissons",
                         "vous": "connaissez",
                         "ils/elles": "connaissent"
+                    },
+                    "passe_compose": {
+                        "je": "ai connu",
+                        "tu": "as connu",
+                        "il/elle": "a connu",
+                        "nous": "avons connu",
+                        "vous": "avez connu",
+                        "ils/elles": "ont connu"
+                    },
+                    "imparfait": {
+                        "je": "connaissais",
+                        "tu": "connaissais",
+                        "il/elle": "connaissait",
+                        "nous": "connaissions",
+                        "vous": "connaissiez",
+                        "ils/elles": "connaissaient"
                     }
                 },
                 {
@@ -531,6 +1011,22 @@
                         "nous": "naissons",
                         "vous": "naissez",
                         "ils/elles": "naissent"
+                    },
+                    "passe_compose": {
+                        "je": "suis né(e)",
+                        "tu": "es né(e)",
+                        "il/elle": "est né(e)",
+                        "nous": "sommes né(e)s",
+                        "vous": "êtes né(e)(s)",
+                        "ils/elles": "sont né(e)s"
+                    },
+                    "imparfait": {
+                        "je": "naissais",
+                        "tu": "naissais",
+                        "il/elle": "naissait",
+                        "nous": "naissions",
+                        "vous": "naissiez",
+                        "ils/elles": "naissaient"
                     }
                 },
                 {
@@ -546,6 +1042,22 @@
                         "nous": "paraissons",
                         "vous": "paraissez",
                         "ils/elles": "paraissent"
+                    },
+                    "passe_compose": {
+                        "je": "ai paru",
+                        "tu": "as paru",
+                        "il/elle": "a paru",
+                        "nous": "avons paru",
+                        "vous": "avez paru",
+                        "ils/elles": "ont paru"
+                    },
+                    "imparfait": {
+                        "je": "paraissais",
+                        "tu": "paraissais",
+                        "il/elle": "paraissait",
+                        "nous": "paraissions",
+                        "vous": "paraissiez",
+                        "ils/elles": "paraissaient"
                     }
                 }
             ]
@@ -567,6 +1079,22 @@
                         "nous": "répondons",
                         "vous": "répondez",
                         "ils/elles": "répondent"
+                    },
+                    "passe_compose": {
+                        "je": "ai répondu",
+                        "tu": "as répondu",
+                        "il/elle": "a répondu",
+                        "nous": "avons répondu",
+                        "vous": "avez répondu",
+                        "ils/elles": "ont répondu"
+                    },
+                    "imparfait": {
+                        "je": "répondais",
+                        "tu": "répondais",
+                        "il/elle": "répondait",
+                        "nous": "répondions",
+                        "vous": "répondiez",
+                        "ils/elles": "répondaient"
                     }
                 },
                 {
@@ -582,6 +1110,22 @@
                         "nous": "attendons",
                         "vous": "attendez",
                         "ils/elles": "attendent"
+                    },
+                    "passe_compose": {
+                        "je": "ai attendu",
+                        "tu": "as attendu",
+                        "il/elle": "a attendu",
+                        "nous": "avons attendu",
+                        "vous": "avez attendu",
+                        "ils/elles": "ont attendu"
+                    },
+                    "imparfait": {
+                        "je": "attendais",
+                        "tu": "attendais",
+                        "il/elle": "attendait",
+                        "nous": "attendions",
+                        "vous": "attendiez",
+                        "ils/elles": "attendaient"
                     }
                 },
                 {
@@ -597,6 +1141,22 @@
                         "nous": "rendons",
                         "vous": "rendez",
                         "ils/elles": "rendent"
+                    },
+                    "passe_compose": {
+                        "je": "ai rendu",
+                        "tu": "as rendu",
+                        "il/elle": "a rendu",
+                        "nous": "avons rendu",
+                        "vous": "avez rendu",
+                        "ils/elles": "ont rendu"
+                    },
+                    "imparfait": {
+                        "je": "rendais",
+                        "tu": "rendais",
+                        "il/elle": "rendait",
+                        "nous": "rendions",
+                        "vous": "rendiez",
+                        "ils/elles": "rendaient"
                     }
                 }
             ]
@@ -618,6 +1178,22 @@
                         "nous": " - ",
                         "vous": " - ",
                         "ils/elles": " - "
+                    },
+                    "passe_compose": {
+                        "je": " - ",
+                        "tu": " - ",
+                        "il/elle": "a fallu",
+                        "nous": " - ",
+                        "vous": " - ",
+                        "ils/elles": " - "
+                    },
+                    "imparfait": {
+                        "je": " - ",
+                        "tu": " - ",
+                        "il/elle": "fallait",
+                        "nous": " - ",
+                        "vous": " - ",
+                        "ils/elles": " - "
                     }
                 },
                 {
@@ -633,6 +1209,22 @@
                         "nous": "devons",
                         "vous": "devez",
                         "ils/elles": "doivent"
+                    },
+                    "passe_compose": {
+                        "je": "ai dû",
+                        "tu": "as dû",
+                        "il/elle": "a dû",
+                        "nous": "avons dû",
+                        "vous": "avez dû",
+                        "ils/elles": "ont dû"
+                    },
+                    "imparfait": {
+                        "je": "devais",
+                        "tu": "devais",
+                        "il/elle": "devait",
+                        "nous": "devions",
+                        "vous": "deviez",
+                        "ils/elles": "devaient"
                     }
                 },
                 {
@@ -648,6 +1240,22 @@
                         "nous": "croyons",
                         "vous": "croyez",
                         "ils/elles": "croient"
+                    },
+                    "passe_compose": {
+                        "je": "ai cru",
+                        "tu": "as cru",
+                        "il/elle": "a cru",
+                        "nous": "avons cru",
+                        "vous": "avez cru",
+                        "ils/elles": "ont cru"
+                    },
+                    "imparfait": {
+                        "je": "croyais",
+                        "tu": "croyais",
+                        "il/elle": "croyait",
+                        "nous": "croyions",
+                        "vous": "croyiez",
+                        "ils/elles": "croyaient"
                     }
                 },
                 {
@@ -663,6 +1271,22 @@
                         "nous": "vivons",
                         "vous": "vivez",
                         "ils/elles": "vivent"
+                    },
+                    "passe_compose": {
+                        "je": "ai vécu",
+                        "tu": "as vécu",
+                        "il/elle": "a vécu",
+                        "nous": "avons vécu",
+                        "vous": "avez vécu",
+                        "ils/elles": "ont vécu"
+                    },
+                    "imparfait": {
+                        "je": "vivais",
+                        "tu": "vivais",
+                        "il/elle": "vivait",
+                        "nous": "vivions",
+                        "vous": "viviez",
+                        "ils/elles": "vivaient"
                     }
                 },
                 {
@@ -678,6 +1302,22 @@
                         "nous": "écrivons",
                         "vous": "écrivez",
                         "ils/elles": "écrivent"
+                    },
+                    "passe_compose": {
+                        "je": "ai écrit",
+                        "tu": "as écrit",
+                        "il/elle": "a écrit",
+                        "nous": "avons écrit",
+                        "vous": "avez écrit",
+                        "ils/elles": "ont écrit"
+                    },
+                    "imparfait": {
+                        "je": "écrivais",
+                        "tu": "écrivais",
+                        "il/elle": "écrivait",
+                        "nous": "écrivions",
+                        "vous": "écriviez",
+                        "ils/elles": "écrivaient"
                     }
                 },
                 {
@@ -693,6 +1333,22 @@
                         "nous": "buvons",
                         "vous": "buvez",
                         "ils/elles": "boivent"
+                    },
+                    "passe_compose": {
+                        "je": "ai bu",
+                        "tu": "as bu",
+                        "il/elle": "a bu",
+                        "nous": "avons bu",
+                        "vous": "avez bu",
+                        "ils/elles": "ont bu"
+                    },
+                    "imparfait": {
+                        "je": "buvais",
+                        "tu": "buvais",
+                        "il/elle": "buvait",
+                        "nous": "buvions",
+                        "vous": "buviez",
+                        "ils/elles": "buvaient"
                     }
                 },
                 {
@@ -708,6 +1364,22 @@
                         "nous": "suivons",
                         "vous": "suivez",
                         "ils/elles": "suivent"
+                    },
+                    "passe_compose": {
+                        "je": "ai suivi",
+                        "tu": "as suivi",
+                        "il/elle": "a suivi",
+                        "nous": "avons suivi",
+                        "vous": "avez suivi",
+                        "ils/elles": "ont suivi"
+                    },
+                    "imparfait": {
+                        "je": "suivais",
+                        "tu": "suivais",
+                        "il/elle": "suivait",
+                        "nous": "suivions",
+                        "vous": "suiviez",
+                        "ils/elles": "suivaient"
                     }
                 },
                 {
@@ -723,6 +1395,22 @@
                         "nous": "courons",
                         "vous": "courez",
                         "ils/elles": "courent"
+                    },
+                    "passe_compose": {
+                        "je": "ai couru",
+                        "tu": "as couru",
+                        "il/elle": "a couru",
+                        "nous": "avons couru",
+                        "vous": "avez couru",
+                        "ils/elles": "ont couru"
+                    },
+                    "imparfait": {
+                        "je": "courais",
+                        "tu": "courais",
+                        "il/elle": "courait",
+                        "nous": "courions",
+                        "vous": "couriez",
+                        "ils/elles": "couraient"
                     }
                 },
                 {
@@ -738,6 +1426,22 @@
                         "nous": "recevons",
                         "vous": "recevez",
                         "ils/elles": "reçoivent"
+                    },
+                    "passe_compose": {
+                        "je": "ai reçu",
+                        "tu": "as reçu",
+                        "il/elle": "a reçu",
+                        "nous": "avons reçu",
+                        "vous": "avez reçu",
+                        "ils/elles": "ont reçu"
+                    },
+                    "imparfait": {
+                        "je": "recevais",
+                        "tu": "recevais",
+                        "il/elle": "recevait",
+                        "nous": "recevions",
+                        "vous": "receviez",
+                        "ils/elles": "recevaient"
                     }
                 },
                 {
@@ -753,6 +1457,22 @@
                         "nous": "mourons",
                         "vous": "mourez",
                         "ils/elles": "meurent"
+                    },
+                    "passe_compose": {
+                        "je": "suis mort(e)",
+                        "tu": "es mort(e)",
+                        "il/elle": "est mort(e)",
+                        "nous": "sommes mort(e)s",
+                        "vous": "êtes mort(e)(s)",
+                        "ils/elles": "sont mort(e)s"
+                    },
+                    "imparfait": {
+                        "je": "mourais",
+                        "tu": "mourais",
+                        "il/elle": "mourait",
+                        "nous": "mourions",
+                        "vous": "mouriez",
+                        "ils/elles": "mouraient"
                     }
                 },
                 {
@@ -768,6 +1488,22 @@
                         "nous": "vêtons",
                         "vous": "vêtez",
                         "ils/elles": "vêtent"
+                    },
+                    "passe_compose": {
+                        "je": "ai vêtu",
+                        "tu": "as vêtu",
+                        "il/elle": "a vêtu",
+                        "nous": "avons vêtu",
+                        "vous": "avez vêtu",
+                        "ils/elles": "ont vêtu"
+                    },
+                    "imparfait": {
+                        "je": "vêtais",
+                        "tu": "vêtais",
+                        "il/elle": "vêtait",
+                        "nous": "vêtions",
+                        "vous": "vêtiez",
+                        "ils/elles": "vêtaient"
                     }
                 },
                 {
@@ -783,6 +1519,22 @@
                         "nous": "plaisons",
                         "vous": "plaisez",
                         "ils/elles": "plaisent"
+                    },
+                    "passe_compose": {
+                        "je": "ai plu",
+                        "tu": "as plu",
+                        "il/elle": "a plu",
+                        "nous": "avons plu",
+                        "vous": "avez plu",
+                        "ils/elles": "ont plu"
+                    },
+                    "imparfait": {
+                        "je": "plaisais",
+                        "tu": "plaisais",
+                        "il/elle": "plaisait",
+                        "nous": "plaisions",
+                        "vous": "plaisiez",
+                        "ils/elles": "plaisaient"
                     }
                 },
                 {
@@ -798,6 +1550,22 @@
                         "nous": "conduisons",
                         "vous": "conduisez",
                         "ils/elles": "conduisent"
+                    },
+                    "passe_compose": {
+                        "je": "ai conduit",
+                        "tu": "as conduit",
+                        "il/elle": "a conduit",
+                        "nous": "avons conduit",
+                        "vous": "avez conduit",
+                        "ils/elles": "ont conduit"
+                    },
+                    "imparfait": {
+                        "je": "conduisais",
+                        "tu": "conduisais",
+                        "il/elle": "conduisait",
+                        "nous": "conduisions",
+                        "vous": "conduisiez",
+                        "ils/elles": "conduisaient"
                     }
                 },
                 {
@@ -813,6 +1581,22 @@
                         "nous": "rions",
                         "vous": "riez",
                         "ils/elles": "rient"
+                    },
+                    "passe_compose": {
+                        "je": "ai ri",
+                        "tu": "as ri",
+                        "il/elle": "a ri",
+                        "nous": "avons ri",
+                        "vous": "avez ri",
+                        "ils/elles": "ont ri"
+                    },
+                    "imparfait": {
+                        "je": "riais",
+                        "tu": "riais",
+                        "il/elle": "riait",
+                        "nous": "riions",
+                        "vous": "riiez",
+                        "ils/elles": "riaient"
                     }
                 },
                 {
@@ -828,6 +1612,22 @@
                         "nous": "acquérons",
                         "vous": "acquérez",
                         "ils/elles": "acquièrent"
+                    },
+                    "passe_compose": {
+                        "je": "ai acquis",
+                        "tu": "as acquis",
+                        "il/elle": "a acquis",
+                        "nous": "avons acquis",
+                        "vous": "avez acquis",
+                        "ils/elles": "ont acquis"
+                    },
+                    "imparfait": {
+                        "je": "acquérais",
+                        "tu": "acquérais",
+                        "il/elle": "acquérait",
+                        "nous": "acquérions",
+                        "vous": "acquériez",
+                        "ils/elles": "acquéraient"
                     }
                 },
                 {
@@ -843,6 +1643,22 @@
                         "nous": "résolvons",
                         "vous": "résolvez",
                         "ils/elles": "résolvent"
+                    },
+                    "passe_compose": {
+                        "je": "ai résolu",
+                        "tu": "as résolu",
+                        "il/elle": "a résolu",
+                        "nous": "avons résolu",
+                        "vous": "avez résolu",
+                        "ils/elles": "ont résolu"
+                    },
+                    "imparfait": {
+                        "je": "résolvais",
+                        "tu": "résolvais",
+                        "il/elle": "résolvait",
+                        "nous": "résolvions",
+                        "vous": "résolviez",
+                        "ils/elles": "résolvaient"
                     }
                 },
                 {
@@ -858,6 +1674,22 @@
                         "nous": "battons",
                         "vous": "battez",
                         "ils/elles": "battent"
+                    },
+                    "passe_compose": {
+                        "je": "ai battu",
+                        "tu": "as battu",
+                        "il/elle": "a battu",
+                        "nous": "avons battu",
+                        "vous": "avez battu",
+                        "ils/elles": "ont battu"
+                    },
+                    "imparfait": {
+                        "je": "battais",
+                        "tu": "battais",
+                        "il/elle": "battait",
+                        "nous": "battions",
+                        "vous": "battiez",
+                        "ils/elles": "battaient"
                     }
                 },
                 {
@@ -873,6 +1705,22 @@
                         "nous": "peignons",
                         "vous": "peignez",
                         "ils/elles": "peignent"
+                    },
+                    "passe_compose": {
+                        "je": "ai peint",
+                        "tu": "as peint",
+                        "il/elle": "a peint",
+                        "nous": "avons peint",
+                        "vous": "avez peint",
+                        "ils/elles": "ont peint"
+                    },
+                    "imparfait": {
+                        "je": "peignais",
+                        "tu": "peignais",
+                        "il/elle": "peignait",
+                        "nous": "peignions",
+                        "vous": "peigniez",
+                        "ils/elles": "peignaient"
                     }
                 },
                 {
@@ -888,6 +1736,22 @@
                         "nous": "craignons",
                         "vous": "craignez",
                         "ils/elles": "craignent"
+                    },
+                    "passe_compose": {
+                        "je": "ai craint",
+                        "tu": "as craint",
+                        "il/elle": "a craint",
+                        "nous": "avons craint",
+                        "vous": "avez craint",
+                        "ils/elles": "ont craint"
+                    },
+                    "imparfait": {
+                        "je": "craignais",
+                        "tu": "craignais",
+                        "il/elle": "craignait",
+                        "nous": "craignions",
+                        "vous": "craigniez",
+                        "ils/elles": "craignaient"
                     }
                 },
                 {
@@ -903,6 +1767,22 @@
                         "nous": "joignons",
                         "vous": "joignez",
                         "ils/elles": "joignent"
+                    },
+                    "passe_compose": {
+                        "je": "ai joint",
+                        "tu": "as joint",
+                        "il/elle": "a joint",
+                        "nous": "avons joint",
+                        "vous": "avez joint",
+                        "ils/elles": "ont joint"
+                    },
+                    "imparfait": {
+                        "je": "joignais",
+                        "tu": "joignais",
+                        "il/elle": "joignait",
+                        "nous": "joignions",
+                        "vous": "joigniez",
+                        "ils/elles": "joignaient"
                     }
                 },
                 {
@@ -918,6 +1798,22 @@
                         "nous": "rompons",
                         "vous": "rompez",
                         "ils/elles": "rompent"
+                    },
+                    "passe_compose": {
+                        "je": "ai rompu",
+                        "tu": "as rompu",
+                        "il/elle": "a rompu",
+                        "nous": "avons rompu",
+                        "vous": "avez rompu",
+                        "ils/elles": "ont rompu"
+                    },
+                    "imparfait": {
+                        "je": "rompais",
+                        "tu": "rompais",
+                        "il/elle": "rompait",
+                        "nous": "rompions",
+                        "vous": "rompiez",
+                        "ils/elles": "rompaient"
                     }
                 },
                 {
@@ -933,6 +1829,22 @@
                         "nous": "vainquons",
                         "vous": "vainquez",
                         "ils/elles": "vainquent"
+                    },
+                    "passe_compose": {
+                        "je": "ai vaincu",
+                        "tu": "as vaincu",
+                        "il/elle": "a vaincu",
+                        "nous": "avons vaincu",
+                        "vous": "avez vaincu",
+                        "ils/elles": "ont vaincu"
+                    },
+                    "imparfait": {
+                        "je": "vainquais",
+                        "tu": "vainquais",
+                        "il/elle": "vainquait",
+                        "nous": "vainquions",
+                        "vous": "vainquiez",
+                        "ils/elles": "vainquaient"
                     }
                 },
                 {
@@ -948,6 +1860,22 @@
                         "nous": "prévoyons",
                         "vous": "prévoyez",
                         "ils/elles": "prévoient"
+                    },
+                    "passe_compose": {
+                        "je": "ai prévu",
+                        "tu": "as prévu",
+                        "il/elle": "a prévu",
+                        "nous": "avons prévu",
+                        "vous": "avez prévu",
+                        "ils/elles": "ont prévu"
+                    },
+                    "imparfait": {
+                        "je": "prévoyais",
+                        "tu": "prévoyais",
+                        "il/elle": "prévoyait",
+                        "nous": "prévoyions",
+                        "vous": "prévoyiez",
+                        "ils/elles": "prévoyaient"
                     }
                 },
                 {
@@ -963,6 +1891,22 @@
                         "nous": "croissons",
                         "vous": "croissez",
                         "ils/elles": "croissent"
+                    },
+                    "passe_compose": {
+                        "je": "ai crû",
+                        "tu": "as crû",
+                        "il/elle": "a crû",
+                        "nous": "avons crû",
+                        "vous": "avez crû",
+                        "ils/elles": "ont crû"
+                    },
+                    "imparfait": {
+                        "je": "croissais",
+                        "tu": "croissais",
+                        "il/elle": "croissait",
+                        "nous": "croissions",
+                        "vous": "croissiez",
+                        "ils/elles": "croissaient"
                     }
                 },
                 {
@@ -978,6 +1922,22 @@
                         "nous": "concluons",
                         "vous": "concluez",
                         "ils/elles": "concluent"
+                    },
+                    "passe_compose": {
+                        "je": "ai conclu",
+                        "tu": "as conclu",
+                        "il/elle": "a conclu",
+                        "nous": "avons conclu",
+                        "vous": "avez conclu",
+                        "ils/elles": "ont conclu"
+                    },
+                    "imparfait": {
+                        "je": "concluais",
+                        "tu": "concluais",
+                        "il/elle": "concluait",
+                        "nous": "concluions",
+                        "vous": "concluiez",
+                        "ils/elles": "concluaient"
                     }
                 },
                 {
@@ -993,6 +1953,22 @@
                         "nous": "fuyons",
                         "vous": "fuyez",
                         "ils/elles": "fuient"
+                    },
+                    "passe_compose": {
+                        "je": "ai fui",
+                        "tu": "as fui",
+                        "il/elle": "a fui",
+                        "nous": "avons fui",
+                        "vous": "avez fui",
+                        "ils/elles": "ont fui"
+                    },
+                    "imparfait": {
+                        "je": "fuyais",
+                        "tu": "fuyais",
+                        "il/elle": "fuyait",
+                        "nous": "fuyions",
+                        "vous": "fuyiez",
+                        "ils/elles": "fuyaient"
                     }
                 },
                 {
@@ -1008,6 +1984,22 @@
                         "nous": "pourvoyons",
                         "vous": "pourvoyez",
                         "ils/elles": "pourvoient"
+                    },
+                    "passe_compose": {
+                        "je": "ai pourvu",
+                        "tu": "as pourvu",
+                        "il/elle": "a pourvu",
+                        "nous": "avons pourvu",
+                        "vous": "avez pourvu",
+                        "ils/elles": "ont pourvu"
+                    },
+                    "imparfait": {
+                        "je": "pourvoyais",
+                        "tu": "pourvoyais",
+                        "il/elle": "pourvoyait",
+                        "nous": "pourvoyions",
+                        "vous": "pourvoyiez",
+                        "ils/elles": "pourvoyaient"
                     }
                 },
                 {
@@ -1023,6 +2015,22 @@
                         "nous": "bouillîmes",
                         "vous": "bouillîtes",
                         "ils/elles": "bouillirent"
+                    },
+                    "passe_compose": {
+                        "je": "ai bouilli",
+                        "tu": "as bouilli",
+                        "il/elle": "a bouilli",
+                        "nous": "avons bouilli",
+                        "vous": "avez bouilli",
+                        "ils/elles": "ont bouilli"
+                    },
+                    "imparfait": {
+                        "je": "bouillais",
+                        "tu": "bouillais",
+                        "il/elle": "bouillait",
+                        "nous": "bouillions",
+                        "vous": "bouilliez",
+                        "ils/elles": "bouillaient"
                     }
                 },
                 {
@@ -1038,6 +2046,22 @@
                         "nous": "cueillons",
                         "vous": "cueillez",
                         "ils/elles": "cueillent"
+                    },
+                    "passe_compose": {
+                        "je": "ai cueilli",
+                        "tu": "as cueilli",
+                        "il/elle": "a cueilli",
+                        "nous": "avons cueilli",
+                        "vous": "avez cueilli",
+                        "ils/elles": "ont cueilli"
+                    },
+                    "imparfait": {
+                        "je": "cueillais",
+                        "tu": "cueillais",
+                        "il/elle": "cueillait",
+                        "nous": "cueillions",
+                        "vous": "cueilliez",
+                        "ils/elles": "cueillaient"
                     }
                 },
                 {
@@ -1053,6 +2077,22 @@
                         "nous": "taisons",
                         "vous": "taisez",
                         "ils/elles": "taisent"
+                    },
+                    "passe_compose": {
+                        "je": "ai tu",
+                        "tu": "as tu",
+                        "il/elle": "a tu",
+                        "nous": "avons tu",
+                        "vous": "avez tu",
+                        "ils/elles": "ont tu"
+                    },
+                    "imparfait": {
+                        "je": "taisais",
+                        "tu": "taisais",
+                        "il/elle": "taisait",
+                        "nous": "taisions",
+                        "vous": "taisiez",
+                        "ils/elles": "taisaient"
                     }
                 },
                 {
@@ -1068,6 +2108,22 @@
                         "nous": "interdisons",
                         "vous": "interdisez",
                         "ils/elles": "interdisent"
+                    },
+                    "passe_compose": {
+                        "je": "ai interdit",
+                        "tu": "as interdit",
+                        "il/elle": "a interdit",
+                        "nous": "avons interdit",
+                        "vous": "avez interdit",
+                        "ils/elles": "ont interdit"
+                    },
+                    "imparfait": {
+                        "je": "interdisais",
+                        "tu": "interdisais",
+                        "il/elle": "interdisait",
+                        "nous": "interdisions",
+                        "vous": "interdisiez",
+                        "ils/elles": "interdisaient"
                     }
                 },
                 {
@@ -1083,6 +2139,22 @@
                         "nous": "maudissons",
                         "vous": "maudissez",
                         "ils/elles": "maudissent"
+                    },
+                    "passe_compose": {
+                        "je": "ai maudit",
+                        "tu": "as maudit",
+                        "il/elle": "a maudit",
+                        "nous": "avons maudit",
+                        "vous": "avez maudit",
+                        "ils/elles": "ont maudit"
+                    },
+                    "imparfait": {
+                        "je": "maudissais",
+                        "tu": "maudissais",
+                        "il/elle": "maudissait",
+                        "nous": "maudissions",
+                        "vous": "maudissiez",
+                        "ils/elles": "maudissaient"
                     }
                 },
                 {
@@ -1098,6 +2170,22 @@
                         "nous": "suffisons",
                         "vous": "suffisez",
                         "ils/elles": "suffisent"
+                    },
+                    "passe_compose": {
+                        "je": "ai suffi",
+                        "tu": "as suffi",
+                        "il/elle": "a suffi",
+                        "nous": "avons suffi",
+                        "vous": "avez suffi",
+                        "ils/elles": "ont suffi"
+                    },
+                    "imparfait": {
+                        "je": "suffisais",
+                        "tu": "suffisais",
+                        "il/elle": "suffisait",
+                        "nous": "suffisions",
+                        "vous": "suffisiez",
+                        "ils/elles": "suffisaient"
                     }
                 },
                 {
@@ -1113,6 +2201,22 @@
                         "nous": "répandons",
                         "vous": "répandez",
                         "ils/elles": "répandent"
+                    },
+                    "passe_compose": {
+                        "je": "ai répandu",
+                        "tu": "as répandu",
+                        "il/elle": "a répandu",
+                        "nous": "avons répandu",
+                        "vous": "avez répandu",
+                        "ils/elles": "ont répandu"
+                    },
+                    "imparfait": {
+                        "je": "répandais",
+                        "tu": "répandais",
+                        "il/elle": "répandait",
+                        "nous": "répandions",
+                        "vous": "répandiez",
+                        "ils/elles": "répandaient"
                     }
                 },
                 {
@@ -1128,6 +2232,22 @@
                         "nous": "cousons",
                         "vous": "cousez",
                         "ils/elles": "cousent"
+                    },
+                    "passe_compose": {
+                        "je": "ai cousu",
+                        "tu": "as cousu",
+                        "il/elle": "a cousu",
+                        "nous": "avons cousu",
+                        "vous": "avez cousu",
+                        "ils/elles": "ont cousu"
+                    },
+                    "imparfait": {
+                        "je": "cousais",
+                        "tu": "cousais",
+                        "il/elle": "cousait",
+                        "nous": "cousions",
+                        "vous": "cousiez",
+                        "ils/elles": "cousaient"
                     }
                 },
                 {
@@ -1143,6 +2263,22 @@
                         "nous": "moulons",
                         "vous": "moulez",
                         "ils/elles": "moulent"
+                    },
+                    "passe_compose": {
+                        "je": "ai moulu",
+                        "tu": "as moulu",
+                        "il/elle": "a moulu",
+                        "nous": "avons moulu",
+                        "vous": "avez moulu",
+                        "ils/elles": "ont moulu"
+                    },
+                    "imparfait": {
+                        "je": "moulais",
+                        "tu": "moulais",
+                        "il/elle": "moulait",
+                        "nous": "moulions",
+                        "vous": "mouliez",
+                        "ils/elles": "moulaient"
                     }
                 },
                 {
@@ -1158,6 +2294,22 @@
                         "nous": "confisons",
                         "vous": "confisez",
                         "ils/elles": "confisent"
+                    },
+                    "passe_compose": {
+                        "je": "ai confit",
+                        "tu": "as confit",
+                        "il/elle": "a confit",
+                        "nous": "avons confit",
+                        "vous": "avez confit",
+                        "ils/elles": "ont confit"
+                    },
+                    "imparfait": {
+                        "je": "confisais",
+                        "tu": "confisais",
+                        "il/elle": "confisait",
+                        "nous": "confisions",
+                        "vous": "confisiez",
+                        "ils/elles": "confisaient"
                     }
                 },
                 {
@@ -1173,6 +2325,22 @@
                         "nous": "émouvons",
                         "vous": "émouvez",
                         "ils/elles": "émeuvent"
+                    },
+                    "passe_compose": {
+                        "je": "ai ému",
+                        "tu": "as ému",
+                        "il/elle": "a ému",
+                        "nous": "avons ému",
+                        "vous": "avez ému",
+                        "ils/elles": "ont ému"
+                    },
+                    "imparfait": {
+                        "je": "émouvais",
+                        "tu": "émouvais",
+                        "il/elle": "émouvait",
+                        "nous": "émouvions",
+                        "vous": "émouviez",
+                        "ils/elles": "émouvaient"
                     }
                 },
                 {
@@ -1188,6 +2356,22 @@
                         "nous": "assoyons",
                         "vous": "assoyez",
                         "ils/elles": "assoient"
+                    },
+                    "passe_compose": {
+                        "je": "ai assis",
+                        "tu": "as assis",
+                        "il/elle": "a assis",
+                        "nous": "avons assis",
+                        "vous": "avez assis",
+                        "ils/elles": "ont assis"
+                    },
+                    "imparfait": {
+                        "je": "assoyais",
+                        "tu": "assoyais",
+                        "il/elle": "assoyait",
+                        "nous": "assoyions",
+                        "vous": "assoyiez",
+                        "ils/elles": "assoyaient"
                     }
                 },
                 {
@@ -1200,6 +2384,22 @@
                         "je": " - ",
                         "tu": " - ",
                         "il/elle": "pleut",
+                        "nous": " - ",
+                        "vous": " - ",
+                        "ils/elles": " - "
+                    },
+                    "passe_compose": {
+                        "je": " - ",
+                        "tu": " - ",
+                        "il/elle": "a plu",
+                        "nous": " - ",
+                        "vous": " - ",
+                        "ils/elles": " - "
+                    },
+                    "imparfait": {
+                        "je": " - ",
+                        "tu": " - ",
+                        "il/elle": "pleuvait",
                         "nous": " - ",
                         "vous": " - ",
                         "ils/elles": " - "
@@ -1218,6 +2418,22 @@
                         "nous": "extrayons",
                         "vous": "extrayez",
                         "ils/elles": "extraient"
+                    },
+                    "passe_compose": {
+                        "je": "ai extrait",
+                        "tu": "as extrait",
+                        "il/elle": "a extrait",
+                        "nous": "avons extrait",
+                        "vous": "avez extrait",
+                        "ils/elles": "ont extrait"
+                    },
+                    "imparfait": {
+                        "je": "extrayais",
+                        "tu": "extrayais",
+                        "il/elle": "extrayait",
+                        "nous": "extrayions",
+                        "vous": "extrayiez",
+                        "ils/elles": "extrayaient"
                     }
                 },
                 {
@@ -1233,6 +2449,22 @@
                         "nous": " - ",
                         "vous": " - ",
                         "ils/elles": "closent"
+                    },
+                    "passe_compose": {
+                        "je": "ai clos",
+                        "tu": "as clos",
+                        "il/elle": "a clos",
+                        "nous": "avons clos",
+                        "vous": "avez clos",
+                        "ils/elles": "ont clos"
+                    },
+                    "imparfait": {
+                        "je": " - ",
+                        "tu": " - ",
+                        "il/elle": " - ",
+                        "nous": " - ",
+                        "vous": " - ",
+                        "ils/elles": " - "
                     }
                 },
                 {
@@ -1248,6 +2480,22 @@
                         "nous": " - ",
                         "vous": " - ",
                         "ils/elles": "siéent"
+                    },
+                    "passe_compose": {
+                        "je": " - ",
+                        "tu": " - ",
+                        "il/elle": " - ",
+                        "nous": " - ",
+                        "vous": " - ",
+                        "ils/elles": " - "
+                    },
+                    "imparfait": {
+                        "je": " - ",
+                        "tu": " - ",
+                        "il/elle": "seyait",
+                        "nous": " - ",
+                        "vous": " - ",
+                        "ils/elles": "seyaient"
                     }
                 },
                 {
@@ -1263,6 +2511,22 @@
                         "nous": "sursoyons",
                         "vous": "sursoyez",
                         "ils/elles": "sursoient"
+                    },
+                    "passe_compose": {
+                        "je": "ai sursis",
+                        "tu": "as sursis",
+                        "il/elle": "a sursis",
+                        "nous": "avons sursis",
+                        "vous": "avez sursis",
+                        "ils/elles": "ont sursis"
+                    },
+                    "imparfait": {
+                        "je": "sursoyais",
+                        "tu": "sursoyais",
+                        "il/elle": "sursoyait",
+                        "nous": "sursoyions",
+                        "vous": "sursoyiez",
+                        "ils/elles": "sursoyaient"
                     }
                 },
                 {
@@ -1278,6 +2542,22 @@
                         "nous": "gisons",
                         "vous": "gisez",
                         "ils/elles": "gisent"
+                    },
+                    "passe_compose": {
+                        "je": " - ",
+                        "tu": " - ",
+                        "il/elle": " - ",
+                        "nous": " - ",
+                        "vous": " - ",
+                        "ils/elles": " - "
+                    },
+                    "imparfait": {
+                        "je": "gisais",
+                        "tu": "gisais",
+                        "il/elle": "gisait",
+                        "nous": "gisions",
+                        "vous": "gisiez",
+                        "ils/elles": "gisaient"
                     }
                 },
                 {
@@ -1293,6 +2573,22 @@
                         "nous": "oyons",
                         "vous": "oyez",
                         "ils/elles": "oient"
+                    },
+                    "passe_compose": {
+                        "je": "ai ouï",
+                        "tu": "as ouï",
+                        "il/elle": "a ouï",
+                        "nous": "avons ouï",
+                        "vous": "avez ouï",
+                        "ils/elles": "ont ouï"
+                    },
+                    "imparfait": {
+                        "je": "oyais",
+                        "tu": "oyais",
+                        "il/elle": "oyait",
+                        "nous": "oyions",
+                        "vous": "oyiez",
+                        "ils/elles": "oyaient"
                     }
                 },
                 {
@@ -1308,6 +2604,22 @@
                         "nous": " - ",
                         "vous": " - ",
                         "ils/elles": "choient"
+                    },
+                    "passe_compose": {
+                        "je": "suis chu(e)",
+                        "tu": "es chu(e)",
+                        "il/elle": "est chu(e)",
+                        "nous": "sommes chu(e)s",
+                        "vous": "êtes chu(e)(s)",
+                        "ils/elles": "sont chu(e)s"
+                    },
+                    "imparfait": {
+                        "je": " - ",
+                        "tu": " - ",
+                        "il/elle": " - ",
+                        "nous": " - ",
+                        "vous": " - ",
+                        "ils/elles": " - "
                     }
                 },
                 {
@@ -1323,6 +2635,22 @@
                         "nous": " - ",
                         "vous": " - ",
                         "ils/elles": "échoient"
+                    },
+                    "passe_compose": {
+                        "je": " - ",
+                        "tu": " - ",
+                        "il/elle": "est échu(e)",
+                        "nous": " - ",
+                        "vous": " - ",
+                        "ils/elles": "sont échu(e)s"
+                    },
+                    "imparfait": {
+                        "je": " - ",
+                        "tu": " - ",
+                        "il/elle": "échoyait",
+                        "nous": " - ",
+                        "vous": " - ",
+                        "ils/elles": "échoyaient"
                     }
                 },
                 {
@@ -1338,6 +2666,22 @@
                         "nous": "déchoyons",
                         "vous": "déchoyez",
                         "ils/elles": "déchoient"
+                    },
+                    "passe_compose": {
+                        "je": "suis déchu(e)",
+                        "tu": "es déchu(e)",
+                        "il/elle": "est déchu(e)",
+                        "nous": "sommes déchu(e)s",
+                        "vous": "êtes déchu(e)(s)",
+                        "ils/elles": "sont déchu(e)s"
+                    },
+                    "imparfait": {
+                        "je": " - ",
+                        "tu": " - ",
+                        "il/elle": " - ",
+                        "nous": " - ",
+                        "vous": " - ",
+                        "ils/elles": " - "
                     }
                 },
                 {
@@ -1353,6 +2697,22 @@
                         "nous": "défaillons",
                         "vous": "défaillez",
                         "ils/elles": "défaillent"
+                    },
+                    "passe_compose": {
+                        "je": "ai défailli",
+                        "tu": "as défailli",
+                        "il/elle": "a défailli",
+                        "nous": "avons défailli",
+                        "vous": "avez défailli",
+                        "ils/elles": "ont défailli"
+                    },
+                    "imparfait": {
+                        "je": "défaillais",
+                        "tu": "défaillais",
+                        "il/elle": "défaillait",
+                        "nous": "défaillions",
+                        "vous": "défailliez",
+                        "ils/elles": "défaillaient"
                     }
                 },
                 {
@@ -1368,6 +2728,22 @@
                         "nous": "faillons",
                         "vous": "faillez",
                         "ils/elles": "faillent"
+                    },
+                    "passe_compose": {
+                        "je": "ai failli",
+                        "tu": "as failli",
+                        "il/elle": "a failli",
+                        "nous": "avons failli",
+                        "vous": "avez failli",
+                        "ils/elles": "ont failli"
+                    },
+                    "imparfait": {
+                        "je": " - ",
+                        "tu": " - ",
+                        "il/elle": " - ",
+                        "nous": " - ",
+                        "vous": " - ",
+                        "ils/elles": " - "
                     }
                 },
                 {
@@ -1383,6 +2759,22 @@
                         "nous": "repaissons",
                         "vous": "repaissez",
                         "ils/elles": "repaissent"
+                    },
+                    "passe_compose": {
+                        "je": "ai repu",
+                        "tu": "as repu",
+                        "il/elle": "a repu",
+                        "nous": "avons repu",
+                        "vous": "avez repu",
+                        "ils/elles": "ont repu"
+                    },
+                    "imparfait": {
+                        "je": "repaissais",
+                        "tu": "repaissais",
+                        "il/elle": "repaissait",
+                        "nous": "repaissions",
+                        "vous": "repaissiez",
+                        "ils/elles": "repaissaient"
                     }
                 }
             ]

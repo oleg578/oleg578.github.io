@@ -1,0 +1,43 @@
+(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),e.crossOrigin===`use-credentials`?t.credentials=`include`:e.crossOrigin===`anonymous`?t.credentials=`omit`:t.credentials=`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})(),document.addEventListener(`DOMContentLoaded`,()=>{let e=document.getElementById(`page-title`),t=document.getElementById(`page-description`),n=document.getElementById(`verb-groups-container`),r=document.getElementById(`top-verbs-list`),i=document.getElementById(`total-patterns`),a=document.getElementById(`most-common-pattern`),o=document.getElementById(`most-irregular`),s=document.getElementById(`easiest-to-learn`),c=document.getElementById(`summary-notes`),l=document.getElementById(`verb-search`),u=document.getElementById(`search-results`),d=document.getElementById(`search-results-list`),f=[];function p(e){if(e.length<3){u.classList.add(`hidden`),d.innerHTML=``;return}let t=e.toLowerCase().trim(),n=f.filter(e=>{if(e.infinitive.toLowerCase().startsWith(t))return!0;if(e.verbes_du_type){let n=e.verbes_du_type.toLowerCase().split(`,`).map(e=>e.trim()).filter(e=>e.length>0).find(e=>e.startsWith(t));if(n)return e.matched_verb=n,!0}return!1});if(n.length===0){u.classList.add(`hidden`),d.innerHTML=``;return}u.classList.remove(`hidden`),d.innerHTML=n.map(e=>`
+            <li class="p-2 hover:bg-gray-100 cursor-pointer" data-infinitive="${e.infinitive}">
+                <strong>${e.infinitive}</strong>
+                ${e.matched_verb?`<span class="text-sm text-blue-500 italic">(trouvé: <span class="font-bold">${e.matched_verb}</span>)</span>`:``}
+            </li>
+        `).join(``),d.querySelectorAll(`li`).forEach(e=>{e.addEventListener(`click`,e=>{let t=e.currentTarget.dataset.infinitive,n=m(t),r=n.querySelector(`#${t}`);if(n){let e=n.closest(`.group-box`).querySelector(`[aria-expanded]`);e.getAttribute(`aria-expanded`)===`false`&&e.click(),r&&r.scrollIntoView({behavior:`smooth`,block:`center`})}u.classList.add(`hidden`)})})}function m(e){let t=document.querySelectorAll(`.group-box`);for(let n of t){let t=n.querySelectorAll(`h3`);for(let r of t)if(r&&r.textContent===e)return n}return null}l.addEventListener(`input`,e=>{p(e.target.value)});let h=document.getElementById(`ru-toggle`);h&&h.addEventListener(`change`,e=>{document.body.classList.toggle(`ru-on`,e.target.checked)}),document.addEventListener(`click`,e=>{!u.contains(e.target)&&!l.contains(e.target)&&u.classList.add(`hidden`)});function g(e){f=[];for(let t in e.conjugation_groups){let n=e.conjugation_groups[t];f.push(...n.verbs)}}function _(e){let t=new Set;if(!e||!e.conjugation_groups||typeof e.conjugation_groups!=`object`)return console.warn(`Warning: 'conjugation_groups' not found or not an object in the JSON data.`),[];for(let n in e.conjugation_groups)if(Object.prototype.hasOwnProperty.call(e.conjugation_groups,n)){let r=e.conjugation_groups[n];r&&r.verbs&&Array.isArray(r.verbs)?r.verbs.forEach(e=>{if(e&&e.infinitive&&typeof e.infinitive==`string`&&t.add(e.infinitive.trim()),e&&e.verbes_du_type&&typeof e.verbes_du_type==`string`){let n=e.verbes_du_type.trim();n.length>0&&n.split(`,`).map(e=>e.trim()).filter(e=>e.length>0).forEach(e=>{t.add(e)})}}):console.warn(`Warning: Verbs array missing or malformed in group '${n}'.`)}return t.size}async function v(){try{let e=await(await fetch(`assets/french_verbes_3m-gr.json`)).json();e.metadata.total_verbs=_(e),y(e)}catch(e){console.error(`Erreur lors du chargement des données\xA0:`,e),n.innerHTML=`<p class="text-red-600 text-center text-xl">Erreur lors du chargement des données</p>`}}function y(l){e.textContent=l.metadata.title,t.textContent=l.metadata.description+`: (total ${l.metadata.total_verbs} verbes )`,g(l);for(let e in l.conjugation_groups){let t=l.conjugation_groups[e],r=b(t);n.appendChild(r)}l.frequency_analysis.top_10_most_frequent.forEach(e=>{let t=document.createElement(`li`);t.className=`flex items-center space-x-2 text-gray-700`,t.innerHTML=`
+                <span class="font-semibold text-indigo-700">${e.rank}. ${e.infinitive}</span>
+                <!--<span class="text-gray-500">(${e.translation})</span>-->
+                <span class="text-sm text-gray-400">— ${e.frequency_note}</span>
+            `,r.appendChild(t)});let u=l.conjugation_patterns_summary;i.innerHTML=`<span class="font-semibold">Nombre total de modèles :</span> ${u.total_patterns}`,a.innerHTML=`<span class="font-semibold">Le plus courant :</span> ${u.most_common_pattern}`,o.innerHTML=`<span class="font-semibold">Les plus irréguliers :</span> ${u.most_irregular}`,s.innerHTML=`<span class="font-semibold">Les plus faciles à apprendre :</span> ${u.easiest_to_learn}`,u.notes.forEach(e=>{let t=document.createElement(`li`);t.textContent=e,t.className=`text-gray-700`,c.appendChild(t)})}function b(e){let t=document.createElement(`div`);t.className=`group-box bg-gradient-to-r from-indigo-600 to-purple-600 text-white cursor-pointer rounded-xl shadow-lg border border-gray-200 overflow-x-hidden`;let n=document.createElement(`div`);n.className=`w-full p-4 text-left flex justify-between items-center text-white font-bold text-xl rounded-xl transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-opacity-75`,n.setAttribute(`aria-expanded`,`false`),n.setAttribute(`aria-controls`,`content-${e.name.replace(/\s+/g,`-`)}`),n.innerHTML=`
+            <div>
+                <h2 class="md:text-2xl text-sm">${e.name}</h2>
+                <p class="text-base font-normal opacity-90">${e.pattern}</p>
+                <span class="text-sm font-normal opacity-80">${e.verbs.length} verbes</span>
+            </div>
+            <svg class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+        `;let r=document.createElement(`div`);return r.id=`content-${e.name.replace(/\s+/g,`-`)}`,r.className=`max-h-0 opacity-0 overflow-x-hidden transition-all duration-500 ease-in-out`,e.verbs.forEach(e=>{let t=S(e);r.appendChild(t)}),n.addEventListener(`click`,()=>{let e=n.getAttribute(`aria-expanded`)===`true`;n.setAttribute(`aria-expanded`,!e),n.querySelector(`svg`).classList.toggle(`rotate-180`,!e),e?(r.classList.remove(`max-h-none`,`opacity-100`),r.classList.add(`max-h-0`,`opacity-0`),r.style.padding=`0`):(r.classList.remove(`max-h-0`,`opacity-0`),r.classList.add(`max-h-none`,`opacity-100`),r.style.padding=`1rem`)}),t.appendChild(n),t.appendChild(r),t}function x(e,t){return t?`
+            <div class="space-y-2">
+                    <h4 class="text-sm md:text-base font-medium text-blue-700">${e}</h4>
+                    <div class="grid grid-rows-3 grid-cols-2 md:grid-cols-3 gap-2 grid-flow-col">
+                        ${Object.entries(t).map(([e,t])=>`
+                            <div class="text-sm md:text-base text-gray-700 flex items-start">
+                                <div class="font-medium min-w-14">${e}<span>:</span></div>
+                                <div class="ml-1 text-blue-900 font-bold">${t}</div>
+                            </div>
+                        `).join(``)}
+                    </div>
+            </div>
+        `:``}function S(e){let t=document.createElement(`div`);return t.id=e.infinitive,t.className=`grid gap-2 bg-white rounded-lg p-4 shadow-sm border border-gray-100 mb-4 last:mb-0`,t.setAttribute(`data-infinitive`,e.infinitive),t.innerHTML=`
+            <div class="flex justify-between items-start">
+                <div class="pr-2">
+                    <h3 class="text-lg font-semibold text-gray-800">${e.infinitive}</h3>
+                    ${e.translation?`<div class="verb-translation text-blue-900 italic font-bold">${e.translation}</div>`:``}
+                </div>
+                <span class="text-sm text-gray-500">${e.verbes_du_type||``}</span>
+            </div>
+            <div>
+            <span class="text-sm text-blue-800">${e.justification||``}</span>
+            </div>
+            ${x(`Présent`,e.present_tense)}
+            ${x(`Passé composé`,e.passe_compose)}
+            ${x(`Imparfait`,e.imparfait)}
+        `,t}v()});

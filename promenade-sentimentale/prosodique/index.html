@@ -93,6 +93,27 @@
     color: var(--text-dim);
   }
 
+  header .nav-link {
+    position: relative;
+    display: inline-block;
+    margin-top: 1rem;
+    font-family: 'Cinzel', serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    text-decoration: none;
+    border: 1px solid rgba(203,213,225,0.5);
+    padding: 0.35rem 0.9rem;
+    transition: color 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+  }
+
+  header .nav-link:hover {
+    color: var(--accent);
+    border-color: var(--border);
+    background: rgba(124,58,237,0.06);
+  }
+
   /* LEGEND */
   .legend {
     display: flex;
@@ -385,6 +406,7 @@
   <div class="header-label">Analyse prosodique intégrale</div>
   <h1>Paul Verlaine</h1>
   <div class="subtitle"><em>L'étang</em> — Fêtes galantes, 1869</div>
+  <a class="nav-link" href="../">← Promenade sentimentale</a>
 </header>
 
 <!-- LEGEND -->

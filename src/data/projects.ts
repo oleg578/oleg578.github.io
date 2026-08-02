@@ -27,7 +27,7 @@ export const projects: Project[] = [
   {
     name: 'FakeData',
     description: 'A small tool for generating mock data for prototyping and testing.',
-    href: '/fakedata/',
+    href: '/fakedata/product_data.json',
     category: 'App',
   },
   {

@@ -19,12 +19,6 @@ export const projects: Project[] = [
     category: 'Article',
   },
   {
-    name: 'FakeShop',
-    description: 'A demo storefront UI exploring product listings and cart interactions.',
-    href: '/fakeshop/',
-    category: 'App',
-  },
-  {
     name: 'FakeData',
     description: 'A small tool for generating mock data for prototyping and testing.',
     href: '/fakedata/product_data.json',
